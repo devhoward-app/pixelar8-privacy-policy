@@ -1,82 +1,46 @@
 # Privacy Policy — PixelAr8
 
-**Effective date:** December 1, 2026
+**Effective date:** December 19, 2026
 
-PixelAr8: Pixel Art Creator is an Android application developed by Howard for creating pixel artwork and sprite animations.
+PixelAr8: Pixel Art Creator is developed by Howard Soriano and designed to work offline without requiring an account.
 
-## 1. Information Collection
+## 1. Your Data
 
-PixelAr8 is designed to function offline. The application does not require account registration or personal information to use its editing features.
+Artwork, projects, preferences, and recovery files are stored on your device or in locations you authorize.
 
-The current release does not intentionally collect or transmit personal information, artwork, or project files to the developer.
+PixelAr8 uses Android's storage and permission mechanisms to protect and access these files. It does not automatically upload them to developer-operated servers.
 
-## 2. Local Data Storage
+You can delete your files manually or clear application data through Android settings. Files saved outside the application may remain after uninstallation.
 
-PixelAr8 stores information on the user's device to support its functionality, including:
+## 2. Crash Reports
 
-- Artwork and project files
-- Animation frames and layers
-- Color palettes
-- Application preferences
-- Automatically saved sessions
-- Project recovery backups
+Google Play may provide crash reports, device information, and performance diagnostics depending on your Android settings.
 
-This information is used for editing, saving, loading, and project recovery.
+We use these reports solely to investigate errors and improve application stability.
 
-## 3. File Access
+Google manages diagnostic collection and retention under its [Privacy Policy](https://policies.google.com/privacy).
 
-PixelAr8 accesses files and storage locations selected by the user when importing images, opening projects, saving projects, or exporting artwork.
+You can manage Usage & Diagnostics through your Android settings.
 
-PixelAr8 does not upload these files to a developer-operated server.
+## 3. Privacy and Sharing
 
-## 4. Data Sharing
+We do not sell personal information, track users for advertising, or automatically share your artwork with third parties.
 
-PixelAr8 does not sell personal information or share user artwork and project files with advertisers or other third parties.
+The current version contains no advertisements, subscriptions, or in-app purchases.
 
-Users may independently share or store their files through other applications or storage providers. These services are governed by their respective privacy policies.
+Third-party storage providers you choose are governed by their own privacy policies.
 
-## 5. Advertisements and Purchases
+Information voluntarily submitted for support and diagnostic information retained by us are protected against unauthorized access and kept only as long as necessary to resolve issues or meet legal obligations.
 
-The current release of PixelAr8 does not display advertisements, offer in-app purchases, or require subscriptions.
+## 4. Contact
 
-Should these features be introduced in future releases, this Privacy Policy will be updated accordingly.
+For privacy inquiries or deletion requests:
 
-## 6. Third-Party Services
+**Developer:** Howard Soriano  
+**Email:** [devhoward.app@gmail.com](mailto:devhoward.app@gmail.com)
 
-PixelAr8 is distributed through Google Play. Google may independently process information according to its own privacy policy.
+This policy may be updated when our data practices change.
 
-Google Privacy Policy: https://policies.google.com/privacy
+---
 
-## 7. Data Security
-
-PixelAr8 uses Android's application storage and file access mechanisms to store and manage local data.
-
-Users are responsible for securing their devices and protecting files saved outside the application's private storage.
-
-## 8. Data Retention and Deletion
-
-Local application data is retained to support continued editing and project recovery.
-
-Users may delete application-private data through Android's application storage settings or by uninstalling PixelAr8.
-
-Project files and exported artwork saved outside the application's private storage may remain and must be deleted separately by the user.
-
-Android or user-selected storage providers may retain backup copies according to their respective settings.
-
-## 9. Changes to This Privacy Policy
-
-This Privacy Policy may be updated to reflect changes in application functionality, data-handling practices, or applicable requirements.
-
-Updated versions will be published on this page with a revised effective date.
-
-## 10. Contact
-
-For questions or concerns regarding this Privacy Policy, please contact:
-
-**Developer:** Howard
-
-**Application:** PixelAr8: Pixel Art Creator
-
-**Package ID:** com.devhoward.pixelar8
-
-**Email:** dehoward.app@gmail.com
+© 2026 Howard Soriano. All rights reserved.
