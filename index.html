@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1c1c1c">
+  <meta name="description" content="How PixelAr8 handles artwork, optional Google Play purchases, diagnostics and privacy requests.">
+  <title>Privacy policy · PixelAr8</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #1c1c1c;
+      --paper: #252525;
+      --ink: #f4f0ee;
+      --copy: #d0cdcb;
+      --muted: #b6b1ae;
+      --accent: #d9927d;
+      --rule: #41403f;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 1.5rem; }
+    body {
+      margin: 0 auto;
+      width: min(100% - 3rem, 65rem);
+      background: var(--bg);
+      color: var(--copy);
+      font: 1rem/1.65 system-ui, sans-serif;
+      overflow-wrap: anywhere;
+    }
+    h1, h2, p { margin: 0; }
+    h1, h2, strong, .brand { color: var(--ink); }
+    h1, h2 { line-height: 1.15; }
+    h1 { font-size: clamp(2.25rem, 6vw, 3.75rem); letter-spacing: -.045em; font-weight: 650; }
+    h2 { font-size: 1.4rem; letter-spacing: -.02em; font-weight: 620; margin-bottom: .9rem; }
+    p + p { margin-top: .85rem; }
+    a { color: var(--accent); text-underline-offset: .22em; }
+    a:hover { color: var(--ink); }
+    a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    ::selection { color: var(--bg); background: var(--accent); }
+    .bar, footer { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .bar { min-height: 4.75rem; border-bottom: 1px solid var(--rule); }
+    .brand { display: flex; align-items: center; gap: .65rem; font-size: 1.23rem; font-weight: 700; letter-spacing: -.04em; }
+    .brand svg { width: 24px; height: 24px; fill: var(--accent); shape-rendering: crispEdges; }
+    .bar a, footer a { font-size: .94rem; font-weight: 550; text-decoration: none; padding: .6rem 0; }
+    a svg { width: 1em; height: 1em; vertical-align: -.12em; stroke: currentColor; stroke-width: 1.6; fill: none; }
+    .bar a:hover, footer a:hover { text-decoration: underline; }
+    header { padding: 2.8rem 0 2.4rem; border-bottom: 1px solid var(--rule); }
+    .date { margin-top: .9rem; font-size: .9rem; color: var(--muted); }
+    .lead { margin-top: 1.4rem; max-width: 42rem; font-size: 1.14rem; line-height: 1.6; }
+    main { display: grid; grid-template-columns: 14rem minmax(0,1fr); gap: clamp(2rem,6vw,5rem); padding-top: 2.45rem; }
+    nav { position: sticky; top: 1.6rem; align-self: start; }
+    nav p, h2 span { font: 600 .82rem/1.45 ui-monospace, monospace; color: var(--accent); letter-spacing: .08em; }
+    nav p { text-transform: uppercase; margin-bottom: .8rem; }
+    nav a { display: block; color: var(--copy); text-decoration: none; padding: .58rem 0; font-size: .95rem; }
+    nav a:hover { color: var(--accent); text-decoration: underline; }
+    h2 span { margin-right: .85rem; vertical-align: .15rem; }
+    section { padding-bottom: 2rem; max-width: 44rem; }
+    section + section { border-top: 1px solid var(--rule); padding-top: 2rem; }
+    .contact { margin: 1rem 0; padding: .95rem 1.2rem; border-left: 3px solid var(--accent); background: var(--paper); }
+    footer { flex-wrap: wrap; border-top: 1px solid var(--rule); padding: 1.2rem 0 2rem; font-size: .88rem; color: var(--muted); }
+    @media (max-width: 48rem) {
+      body { width: calc(100% - 2.5rem); }
+      .bar { min-height: 4rem; }
+      header { padding: 2rem 0 1.6rem; }
+      .lead { max-width: none; font-size: 1.04rem; }
+      main { display: block; padding-top: 0; }
+      nav { position: static; margin-bottom: 1.8rem; padding: .75rem 0; border-bottom: 1px solid var(--rule); display: flex; flex-wrap: wrap; gap: 0 1.2rem; }
+      nav p { display: none; }
+      nav a { color: var(--accent); padding: .55rem 0; font-size: .9rem; }
+      section { padding-bottom: 1.5rem; }
+      section + section { padding-top: 1.5rem; }
+      h2 { font-size: 1.25rem; }
+      footer { gap: .25rem 1rem; }
+    }
+    @media print {
+      :root { color-scheme: light; --ink: #111; --copy: #222; --muted: #444; --accent: #863c28; --bg: white; --paper: white; --rule: #ccc; }
+      body { width: 100%; font-size: 11pt; }
+      nav, .bar a, footer a { display: none; }
+      main { display: block; }
+      header { padding: 1rem 0; }
+      .lead, section { max-width: none; }
+      h2 { break-after: avoid; }
+    }
+  </style>
+</head>
+<body id="top">
+  <div class="bar">
+    <div class="brand">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M0 0h10v10H0zM14 0h10v10H14zM0 14h10v10H0zM14 14h10v10H14z"/></svg>
+      PixelAr8
+    </div>
+    <a href="https://devhoward-app.github.io/Pixelar8-Manual/">User manual <svg aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+  </div>
+  <header>
+    <h1>Privacy policy</h1>
+    <p class="date">Updated <time datetime="2026-12-27">December 27, 2026</time></p>
+    <p class="lead">You can draw, animate, save and export offline without a PixelAr8 account. Both free and Premium editing are ad-free.</p>
+  </header>
+  <main>
+    <nav aria-label="Policy sections">
+      <p>On this page</p>
+      <a href="#artwork">Artwork and storage</a>
+      <a href="#premium">Premium purchases</a>
+      <a href="#diagnostics">Diagnostics</a>
+      <a href="#support">Support and deletion</a>
+    </nav>
+    <div>
+      <section id="artwork">
+        <h2><span aria-hidden="true">01</span>Artwork and storage</h2>
+        <p>PixelAr8 stores projects, reference images, preferences and recovery copies on your device or in locations you choose. PixelAr8 does not upload your artwork to us. If you choose a cloud folder, the storage provider’s privacy policy applies.</p>
+        <p>We do not sell personal information or track you for advertising.</p>
+      </section>
+      <section id="premium">
+        <h2><span aria-hidden="true">02</span>Premium purchases</h2>
+        <p>PixelAr8 offers an optional prepaid subscription on Android. Premium turns off the break timer and reminders for the period you buy. It does not renew automatically. Children should ask a parent or guardian before buying.</p>
+        <p><strong>Google Play</strong> handles payments and refunds. We do not receive your card details. PixelAr8 checks your purchases with Google Play to activate or restore Premium. It uses a purchase token to tell Google Play when you’ve received Premium. PixelAr8 does not save this token or send it to a server we operate.</p>
+        <p><strong>Offline access</strong> lasts up to seven days after a successful online check. PixelAr8 stores your Premium status, the time of that check and device clock readings on your device. When available, it also saves the restart count to measure time across restarts.</p>
+        <p>PixelAr8 checks for a connection so it can retry when you’re online. If the timer returns, reconnect using the Google Play account you used to subscribe.</p>
+      </section>
+      <section id="diagnostics">
+        <h2><span aria-hidden="true">03</span>Diagnostics</h2>
+        <p>Depending on your Android settings, Google Play may provide crash reports, device information and performance data. We use these to fix errors and improve stability. You can change <strong>Usage &amp; diagnostics</strong> in Android settings.</p>
+        <p><a href="https://policies.google.com/privacy">Google’s Privacy Policy</a> explains how Google handles purchases and diagnostics.</p>
+      </section>
+      <section id="support">
+        <h2><span aria-hidden="true">04</span>Support and deletion</h2>
+        <p>Back up your work before clearing app data or uninstalling PixelAr8. Either action removes local app data, including recovery copies and saved Premium status. Delete files saved elsewhere from the folder or provider you chose. Uninstalling does not erase Google Play’s purchase records.</p>
+        <p>If you email us, we use your address, message and attachments to respond. We restrict access to support and diagnostic information and keep it only as long as needed to resolve an issue or meet legal obligations.</p>
+        <p>For privacy questions or to request deletion of information we hold, contact the developer. Parents and guardians can write on a child’s behalf. Please leave out payment details and purchase tokens.</p>
+        <div class="contact"><strong>Howard Soriano · DevHoward</strong><br><a href="mailto:devhoward.app@gmail.com">devhoward.app@gmail.com</a></div>
+        <p>We update this policy when our data practices change. For the offline notice in PixelAr8, tap the app logo and choose <strong>Privacy Policy</strong>.</p>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <span>© 2026 Howard Soriano. All rights reserved.</span>
+    <a href="#top">Back to top <svg aria-hidden="true" viewBox="0 0 16 16"><path d="M8 15V2M2 8l6-6 6 6"/></svg></a>
+  </footer>
+</body>
+</html>
